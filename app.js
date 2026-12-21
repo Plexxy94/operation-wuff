@@ -72,6 +72,12 @@
   lb.addEventListener("click", function () { lb.hidden = true; });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") lb.hidden = true; });
 
+  // Aufgaben
+  var off = D.aufgaben.filter(function (a) { return !a[1]; }), fer = D.aufgaben.filter(function (a) { return a[1]; });
+  $("#offen").innerHTML = off.map(function (a) { return "<li>" + a[0] + "</li>"; }).join("");
+  $("#fertig").innerHTML = fer.map(function (a) { return '<li class="ok">' + a[0] + "</li>"; }).join("");
+  $("#todotext").textContent = "Schon " + fer.length + " von " + D.aufgaben.length + " Dingen geschafft, und die Vorfreude wächst";
+
   // Einkaufsliste
   var total = 0, done = 0;
   $("#cards").innerHTML = D.liste.map(function (g) {
