@@ -90,6 +90,7 @@ dt{font-weight:700;color:var(--brown)}dd{margin:0;text-align:right}
 #bar{height:100%;width:0;background:linear-gradient(90deg,var(--caramel),#f0b25f);border-radius:999px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
 .progtext{text-align:center;margin:.6rem 0 2rem;font-weight:600;color:var(--brown)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;align-items:start}
 .card{background:var(--card);border-radius:20px;padding:1.2rem 1.3rem;box-shadow:0 4px 14px rgba(90,59,36,.1)}
 .card h3{font-size:1.25rem;margin-bottom:.6rem}
 .card ul{list-style:none;margin:0;padding:0}

@@ -19,6 +19,35 @@ window.WUFF = {
     ["Gewicht", "ca. 18 bis 32 kg"],
     ["Lebenserwartung", "11 bis 14 Jahre"]
   ],
+  // Aufgaben: [Text, erledigt]
+  aufgaben: [
+    ["Namen festlegen", false],
+    ["Abholtermin mit dem Züchter vereinbaren", false],
+    ["Kaufvertrag und Papiere vom Züchter prüfen", false],
+    ["Futterprobe und aktuelles Futter beim Züchter erfragen", false],
+    ["Welpensichere Wohnung herstellen", false],
+    ["Schlafplatz, Laufstall und Rückzugsort festlegen", false],
+    ["Garten aufräumen und pflegen", false],
+    ["Zugang zum Vorgarten erleichtern", false],
+    ["Katzenklo absichern", false],
+    ["Katzen: erhöhte Futterstelle", false],
+    ["Dokumentenmappe anlegen", false],
+    ["Tierarzt in der Nähe auswählen und ersten Check-up planen", false],
+    ["Notdienst-Tierklinik heraussuchen und Nummer speichern", false],
+    ["Impfplan und Entwurmung im Kalender eintragen", false],
+    ["Floh- und Zeckenschutz mit dem Tierarzt klären", false],
+    ["Kastration und Zahnwechsel mit dem Tierarzt besprechen", false],
+    ["Ersten Tierarzt-Check durchführen", false],
+    ["Hund bei TASSO oder FINDEFIX registrieren", false],
+    ["Hundehaftpflicht abschließen", false],
+    ["OP-Versicherung prüfen und entscheiden", false],
+    ["Hundesteuer anmelden", false],
+    ["Hundeschule oder Welpenkurs recherchieren und anmelden", false],
+    ["Urlaubsbetreuung klären", true],
+    ["Plan für Fütterung, Gassi-Zeiten und Stubenreinheit aufstellen", true],
+    ["Betreuung in den ersten Tagen nach dem Einzug vereinbaren", true],
+    ["Garten auf Lücken und Giftpflanzen prüfen", true]
+  ],
   liste: [
     { gruppe: "Schlafen und Ruhe", icon: "🛏️", punkte: [
       ["Hundebett / Liegekissen", true], ["2 waschbare Decken", false], ["Rückzugsort für zu Hause", false] ] },
