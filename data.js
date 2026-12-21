@@ -1,14 +1,14 @@
 // Inhalte der Seite. Wird später aus Notion aktualisiert.
 window.WUFF = {
-  name: null,            // z. B. "Bruno" sobald der Name feststeht
-  einzug: null,          // z. B. "2027-01-16" für den Countdown, sonst null
+  name: "Rudolf",        // vorläufiger Name
+  einzug: "2027-01-08",  // frühestens
   stationen: [
     { titel: "Die Idee",         text: "Wir wollen beide einen Hund. Der Gedanke wird zum Plan.", status: "done" },
     { titel: "Die Rasse",        text: "Ruhig, treu, familienfreundlich: Es wird ein Eurasier.",   status: "done" },
     { titel: "Der Besuch",       text: "Wir lernen die Welpen kennen und verlieben uns sofort.",   status: "done" },
     { titel: "Reserviert",       text: "Unser Rüde ist reserviert. Jetzt wird es ernst!",          status: "done" },
     { titel: "Die Vorbereitung", text: "Körbchen, Leine, Napf: Die Einkaufsliste wird abgehakt.",  status: "now"  },
-    { titel: "Der Einzug",       text: "Bald zieht er bei uns ein.",                               status: "todo" },
+    { titel: "Der Einzug",       text: "Frühestens ab dem 8. Januar zieht er bei uns ein.",                             status: "todo" },
     { titel: "Die erste Runde",  text: "Erster Spaziergang, erstes Abenteuer.",                    status: "todo" }
   ],
   steckbrief: [

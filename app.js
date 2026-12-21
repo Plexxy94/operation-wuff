@@ -8,7 +8,7 @@
     $("#hundename").textContent = D.name;
   }
   if (D.einzug) {
-    var cd = $("#countdown"); cd.hidden = false;
+    var cd = $("#countdown"); cd.hidden = false; $("#einzughint").hidden = false;
     var tick = function () {
       var ms = new Date(D.einzug + "T12:00:00") - new Date();
       if (ms < 0) { cd.innerHTML = "<div><b>🎉</b><small>Er ist da!</small></div>"; return; }

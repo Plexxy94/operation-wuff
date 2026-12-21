@@ -29,6 +29,7 @@ h2::after{content:"🐾";display:block;font-size:1.1rem;margin-top:.3rem;opacity
 @keyframes float{50%{transform:rotate(2deg) translateY(-14px)}}
 
 .countdown{display:flex;gap:.8rem;margin:0 0 1.6rem}
+.hint-line{margin:-.8rem 0 1.4rem;font-size:.9rem;color:var(--brown);opacity:.8}
 .countdown div{background:var(--card);border-radius:16px;padding:.6rem 1rem;text-align:center;box-shadow:0 4px 14px rgba(90,59,36,.12)}
 .countdown b{display:block;font:700 1.9rem var(--head);color:var(--caramel)}
 .countdown small{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
