@@ -36,19 +36,19 @@ window.WUFF = {
   ],
   liste: [
     { gruppe: "Schlafen und Ruhe", icon: "🛏️", punkte: [
-      ["Hundebett / Liegekissen", true], ["2 waschbare Decken", false], ["Rückzugsort für zu Hause", false] ] },
+      ["Hundebett / Liegekissen", true], ["2 waschbare Decken", true], ["Rückzugsort für zu Hause", false] ] },
     { gruppe: "Fressen und Trinken", icon: "🍖", punkte: [
       ["Futter- und Wassernapf", true], ["Rutschfeste Unterlage", true], ["Welpenfutter", false],
       ["Aufbewahrungsbox fürs Futter", false], ["Trainingsleckerlis", false], ["Kauartikel", false], ["Schleckmatte oder Kong", false] ] },
     { gruppe: "Gassi und Unterwegs", icon: "🦮", punkte: [
-      ["Halsband", false], ["Geschirr", false], ["Leine", false], ["Schleppleine", true], ["Adressanhänger", false],
-      ["Kotbeutel und Spender", true], ["Reisenapf und Wasserflasche", false], ["Transportbox oder Matte", true],
-      ["Leuchthalsband oder Reflektorband", false], ["Clicker", true], ["Leckerlitasche", false] ] },
+      ["Halsband", true], ["Geschirr", true], ["Leine", true], ["Schleppleine", true], ["Adressanhänger", false],
+      ["Kotbeutel und Spender", true], ["Transportbox oder Matte", true],
+      ["Leuchthalsband oder Reflektorband", false], ["Clicker", true], ["Leckerlitasche", true] ] },
     { gruppe: "Pflege und Gesundheit", icon: "🧼", punkte: [
       ["Bürste und Kamm", true], ["Zeckenzange", true], ["Mildes Hundeshampoo", true], ["Krallenzange", false],
-      ["Zahnpflege-Set", false], ["Handtücher für den Hund", true], ["Erste-Hilfe-Set", false], ["Fieberthermometer", false] ] },
+      ["Handtücher für den Hund", true], ["Erste-Hilfe-Set", false], ["Fieberthermometer", false] ] },
     { gruppe: "Spielzeug", icon: "🧸", punkte: [
-      ["Kauspielzeug", false], ["Plüschspielzeug", false], ["Zerrspielzeug", false], ["Schnüffelteppich", false] ] },
+      ["Kauspielzeug", false], ["Plüschspielzeug", true], ["Zerrspielzeug", false], ["Schnüffelteppich", false] ] },
     { gruppe: "Zuhause", icon: "🏠", punkte: [
       ["Enzymreiniger", false], ["Küchenrolle und Putzlappen", false], ["Kabelschutz", false], ["Türgitter", false] ] }
   ],
