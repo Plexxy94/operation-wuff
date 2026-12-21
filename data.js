@@ -54,9 +54,14 @@ window.WUFF = {
   ],
   galerie: [
     ["welpe-02.jpg", "Träumer"],
+    ["welpe-07.jpg", "Wer ist denn da?"],
     ["welpe-03.jpg", "Hört da jemand zu?"],
+    ["welpe-08.jpg", "Erster Heulversuch"],
     ["welpe-04.jpg", "Zwei Entdecker"],
+    ["welpe-09.jpg", "Flauschalarm"],
     ["welpe-05.jpg", "Kuschelzeit"],
-    ["welpe-06.jpg", "Müde Welpen"]
+    ["welpe-10.jpg", "Neugierig"],
+    ["welpe-06.jpg", "Müde Welpen"],
+    ["welpe-11.jpg", "Auf Erkundungstour"]
   ]
 };
