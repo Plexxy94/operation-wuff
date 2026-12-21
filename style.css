@@ -99,6 +99,11 @@ dt{font-weight:700;color:var(--brown)}dd{margin:0;text-align:right}
 .card li.ok{color:#8a8279;text-decoration:line-through}
 .card li.ok::before{content:"✔";color:var(--leaf);text-decoration:none}
 
+#todo .card li{padding-left:0}
+#todo .card li::before{content:none}
+#todo .card li.ok{text-decoration:none;color:var(--coal)}
+#todo .card li+li{border-top:1px dashed rgba(90,59,36,.15);padding-top:.5rem;margin-top:.3rem}
+
 footer{position:relative;z-index:1;text-align:center;padding:2rem;color:#8a7a6c;background:var(--sand)}
 
 @media(max-width:720px){

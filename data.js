@@ -21,18 +21,18 @@ window.WUFF = {
   ],
   // Aufgaben, freundlich formuliert: [Text, geschafft]
   aufgaben: [
-    ["Betreuung für den Urlaub geklärt", true],
-    ["Alltagsplan für Füttern, Gassi und Stubenreinheit steht", true],
-    ["Betreuung für die ersten Tage ist geplant", true],
-    ["Garten ist welpensicher geprüft", true],
-    ["Den perfekten Namen finden", false],
-    ["Kuscheliges Schlaf- und Rückzugsplätzchen einrichten", false],
-    ["Die Wohnung welpenfit machen", false],
-    ["Die Katzen bekommen ihre eigenen Lieblingsplätze", false],
-    ["Den Abholtag vorbereiten", false],
-    ["Tierarzt und Notfallnummern bereitlegen", false],
-    ["Eine passende Hundeschule aussuchen", false],
-    ["Anmeldungen und Absicherung für Rudolf erledigen", false]
+    ["🏖️ Urlaubs-Betreuung? Läuft, Rudolf hat jetzt schon Fans", true],
+    ["📅 Der Alltagsplan steht: Fressen, Gassi und Stubenreinheit", true],
+    ["🤗 Die ersten Tage sind liebevoll durchgeplant", true],
+    ["🌿 Der Garten ist geprüft: Abenteuerland für kleine Pfoten", true],
+    ["✨ Den perfekten Namen finden (Rudolf ist schon ein heißer Kandidat)", false],
+    ["🛏️ Ein kuscheliges Wohlfühl-Plätzchen einrichten", false],
+    ["🏡 Das Zuhause welpenfit machen", false],
+    ["🐱 Die Katzen bekommen ihre eigenen Lieblings-Aussichtsplätze", false],
+    ["🚗 Den großen Abholtag vorbereiten", false],
+    ["🩺 Das Tierarzt-Team kennenlernen", false],
+    ["🎓 Die passende Welpenschule aussuchen", false],
+    ["🛡️ Rundum-sorglos-Paket für Rudolf zusammenstellen", false]
   ],
   liste: [
     { gruppe: "Schlafen und Ruhe", icon: "🛏️", punkte: [

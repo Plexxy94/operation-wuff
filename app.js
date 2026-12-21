@@ -76,7 +76,7 @@
   var off = D.aufgaben.filter(function (a) { return !a[1]; }), fer = D.aufgaben.filter(function (a) { return a[1]; });
   $("#offen").innerHTML = off.map(function (a) { return "<li>" + a[0] + "</li>"; }).join("");
   $("#fertig").innerHTML = fer.map(function (a) { return '<li class="ok">' + a[0] + "</li>"; }).join("");
-  $("#todotext").textContent = "Schon " + fer.length + " von " + D.aufgaben.length + " Dingen geschafft, und die Vorfreude wächst";
+  $("#todotext").textContent = fer.length + " Dinge sind schon startklar, und die Vorfreude wächst jeden Tag 🐾";
 
   // Einkaufsliste
   var total = 0, done = 0;
