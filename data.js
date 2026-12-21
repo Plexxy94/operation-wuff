@@ -45,7 +45,7 @@ window.WUFF = {
       ["Kotbeutel und Spender", true], ["Reisenapf und Wasserflasche", false], ["Transportbox oder Matte", true],
       ["Leuchthalsband oder Reflektorband", false], ["Clicker", true], ["Leckerlitasche", false] ] },
     { gruppe: "Pflege und Gesundheit", icon: "🧼", punkte: [
-      ["Bürste und Kamm", false], ["Zeckenzange", true], ["Mildes Hundeshampoo", true], ["Krallenzange", false],
+      ["Bürste und Kamm", true], ["Zeckenzange", true], ["Mildes Hundeshampoo", true], ["Krallenzange", false],
       ["Zahnpflege-Set", false], ["Handtücher für den Hund", true], ["Erste-Hilfe-Set", false], ["Fieberthermometer", false] ] },
     { gruppe: "Spielzeug", icon: "🧸", punkte: [
       ["Kauspielzeug", false], ["Plüschspielzeug", false], ["Zerrspielzeug", false], ["Schnüffelteppich", false] ] },
