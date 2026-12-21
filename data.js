@@ -59,9 +59,9 @@ window.WUFF = {
     ["welpe-08.jpg", "Erster Heulversuch"],
     ["welpe-04.jpg", "Zwei Entdecker"],
     ["welpe-09.jpg", "Flauschalarm"],
-    ["welpe-05.jpg", "Kuschelzeit"],
+    ["welpe-05.jpg", "Kuschelzeit mit Mama"],
     ["welpe-10.jpg", "Neugierig"],
-    ["welpe-06.jpg", "Müde Welpen"],
+    ["welpe-06.jpg", "Schlafen bei Mama"],
     ["welpe-11.jpg", "Auf Erkundungstour"]
   ]
 };
