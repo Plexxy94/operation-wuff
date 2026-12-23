@@ -53,6 +53,7 @@ window.WUFF = {
       ["Enzymreiniger", false], ["Küchenrolle und Putzlappen", false], ["Kabelschutz", false], ["Türgitter", false] ] }
   ],
   galerie: [
+    ["welpe-13.jpg", "Eingerollt und selig"],
     ["welpe-02.jpg", "Träumer"],
     ["welpe-07.jpg", "Wer ist denn da?"],
     ["welpe-03.jpg", "Hört da jemand zu?"],
